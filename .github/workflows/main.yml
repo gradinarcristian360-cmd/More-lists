@@ -1,0 +1,13 @@
+name: Build Geode Mod
+on: [push, workflow_dispatch]
+
+jobs:
+  android64:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: geode-sdk/build-geode-mod-docker@v1
+        with:
+          target: android64
+          upload: true
+          
