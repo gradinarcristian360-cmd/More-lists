@@ -1,9 +1,0 @@
-{
-    "geode": "6.0.0",
-    "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
-    "id": "wooru.more-lists",
-    "name": "More Lists",
-    "version": "v1.0.0",
-    "developer": "wooru",
-    "description": "A button with 30 level lists. Works alongside Global List Integration."
-}
