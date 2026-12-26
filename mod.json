@@ -1,9 +1,10 @@
 {
     "geode": "6.0.0",
     "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
-    "id": "yourname.more-lists",
+    "id": "wooru.more-lists",
     "name": "More Lists",
-    "version": "v1.2.0",
+    "version": "v1.3.0",
+    "dependencies": { "xboctatuk.globallistpositions": { "version": ">=v3.0.0", "required": true } } 
     "developer": "YourName",
     "description": "A button with top 150 level lists in-game. Works alongside Global List Integration."
 }
