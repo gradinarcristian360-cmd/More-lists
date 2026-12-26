@@ -4,7 +4,9 @@
     "id": "wooru.more-lists",
     "name": "More Lists",
     "version": "v1.3.0",
-    "dependencies": { "xboctatuk.globallistpositions": { "version": ">=v3.0.0", "required": true } } 
-    "developer": "YourName",
-    "description": "A button with top 150 level lists in-game. Works alongside Global List Integration."
+    "developer": "wooru",
+    "description": "Top 150 level lists in-game",
+    "dependencies": {
+        "xboctatuk.globallistpositions": { "version": ">=v3.0.0", "required": true }
+    }
 }
