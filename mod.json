@@ -1,0 +1,9 @@
+{
+    "geode": "6.0.0",
+    "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+    "id": "yourname.more-lists",
+    "name": "More Lists",
+    "version": "v1.2.0",
+    "developer": "YourName",
+    "description": "A button with top 150 level lists in-game. Works alongside Global List Integration."
+}
